@@ -1,0 +1,25 @@
+/* Don't change the existing CSS. */
+
+.box {
+  background-color: blue;
+  padding: 10px;
+}
+
+p {
+  color: yellow;
+  margin: 0;
+  padding: 0;
+}
+#outer-box {
+  padding: 10px;
+  background-color: purple;
+}
+.white-text {
+  color: white;
+  background-color: red;
+  padding: 20px;
+}
+.yellow-text {
+  color: yellow;
+  padding: 10px 0px 10px 20px;
+}
